@@ -13,6 +13,7 @@
 | [`rules/ai-openai.list`](rules/ai-openai.list) | Shadowrocket / Surge / Mihomo | OpenAI / ChatGPT Web 与 iOS App 核心域名 |
 | [`rules/ai-gemini-cursor.list`](rules/ai-gemini-cursor.list) | Shadowrocket / Surge / Mihomo | Google Gemini、AI Studio、NotebookLM、xAI Grok、Perplexity 与 Cursor 域名 |
 | [`mihomo/ai-groups-snippet.yaml`](mihomo/ai-groups-snippet.yaml) | Clash Verge Rev / FlClash / Mihomo | `rule-providers` 与前置分流规则参考片段 |
+| [`mihomo/dual-provider-ai-overlay.yaml`](mihomo/dual-provider-ai-overlay.yaml) | Clash Verge Rev / FlClash / Mihomo | **双机场混合分流模板**：保留原有大流量机场跑日常下载，仅将 Claude / OpenAI / Cursor / 动画疯精准锁定至帆桥 1x 纯净家宽/专用出口 |
 | [`loon/fanqiao-ai.plugin`](loon/fanqiao-ai.plugin) | Loon (iOS/iPadOS/macOS) | Loon 插件片段：Claude / ChatGPT / Gemini / Cursor 固定出口规则（需在 Loon 中配置 `AI 专线` 策略组） |
 | [`sing-box/ai-route-snippet.json`](sing-box/ai-route-snippet.json) | sing-box 1.12+ | 原生 JSON `route.rules` AI 分流参考片段 |
 
@@ -33,7 +34,7 @@
 - **官网首页**：<https://fanqiao.net/> ｜ [关于帆桥跨境与官方架构介绍](https://fanqiao.net/about)
 - **2026 热门机场与 VPN 核心参数横向对比表**：<https://fanqiao.net/compare>
 - **套餐价格与方案对比**：<https://fanqiao.net/pricing>
-- **全球地区与全站 1x 标准倍率架构**：<https://fanqiao.net/locations>
+- **全球地区与全站最高 1x 标准倍率架构**：<https://fanqiao.net/locations>
 - **客户端下载指南**：<https://fanqiao.net/download>
 - **全部教程中心（60 篇）**：<https://fanqiao.net/guide>
 - **重点教程**：
