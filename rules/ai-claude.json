@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "claude.ai",
+        "claude.com",
+        "clau.de",
+        "anthropic.com",
+        "claudeusercontent.com",
+        "stripe.com",
+        "stripe.network",
+        "stripecdn.com",
+        "intercom.io",
+        "intercomcdn.com",
+        "statsigapi.net",
+        "sentry.io",
+        "statsig.com",
+        "statsigcdn.com",
+        "featuregates.org",
+        "prodregistryv2.org"
+      ]
+    }
+  ]
+}

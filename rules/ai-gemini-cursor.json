@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "gemini.google.com",
+        "aistudio.google.com",
+        "notebooklm.google.com",
+        "generativelanguage.googleapis.com",
+        "alkalimakersuite-pa.clients6.google.com",
+        "proactivebackend-pa.googleapis.com",
+        "robinfrontend-pa.googleapis.com",
+        "aisandbox-pa.googleapis.com"
+      ],
+      "domain_suffix": [
+        "gemini.google",
+        "notebooklm.google",
+        "deepmind.google",
+        "ai.google.dev",
+        "labs.google",
+        "perplexity.ai",
+        "x.ai",
+        "grok.com",
+        "cursor.com",
+        "cursor.sh",
+        "cursorapi.com",
+        "cursor-cdn.com",
+        "windsurf.com",
+        "codeium.com",
+        "codeiumdata.com"
+      ]
+    }
+  ]
+}
