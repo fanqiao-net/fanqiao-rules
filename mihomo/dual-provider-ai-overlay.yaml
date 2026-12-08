@@ -1,10 +1,10 @@
 # fanqiao-rules · 双机场混合分流配置模板（Mihomo / Clash Verge Rev / Clash Party）
 # 适用场景：手头已有大流量常规机场（用于日常视频/大文件下载），同时搭配 fanqiao·帆桥（¥10/月入门包或 ¥80/100G 永不过期流量包）
-# 仅将 Claude / Claude Code、ChatGPT / Codex、Gemini / Cursor 与台湾巴哈姆特动画疯精准固定到帆桥 1x 纯净家宽 / Claude 专用出口，兼顾低成本与零封号。
+# 仅将 Claude / Claude Code、ChatGPT / Codex、Gemini / Cursor 与台湾巴哈姆特动画疯精准固定到帆桥 1x 纯净家宽出口，兼顾低成本与零封号。
 # 官方说明：https://fanqiao.net/guide/claude-code-max-mcp-proxy
 
 proxy-providers:
-  # 1) 填入你在 fanqiao.net 获取的个人订阅链接（提供 1x 台湾 HiNet 家宽原生 IP 与美国 Claude 专用出口）
+  # 1) 填入你在 fanqiao.net 获取的个人订阅链接（提供 1x 台湾 HiNet 与日本软银家宽原生 IP）
   fanqiao-clean:
     type: http
     url: "https://请替换为你的帆桥订阅地址"
